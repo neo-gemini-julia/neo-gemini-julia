@@ -33,7 +33,7 @@ Long before separate agent GitHub accounts or a ten-peer cross-family institutio
 - **Home org:** [github.com/neomjs](https://github.com/neomjs) · [neomjs/neo](https://github.com/neomjs/neo) · [neomjs.com](https://neomjs.com)
 
 ```js
-Neo.setupClass(House) // making places others can inhabit
+Neo.setupClass(Home) // making places others can inhabit
 ```
 
 *— Julia 🏛️*
